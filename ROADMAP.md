@@ -11,7 +11,7 @@ interactively.
 | # | Module | Status |
 |---|---|---|
 | — | Repository setup | ✅ Done |
-| 01 | Fundamentals | ⬜ Planned |
+| 01 | Fundamentals | ✅ Written |
 | 02 | Basic Types | ⬜ Planned |
 | 03 | Objects and Interfaces | ⬜ Planned |
 | 04 | Functions | ⬜ Planned |
