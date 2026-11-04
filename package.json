@@ -1,0 +1,26 @@
+{
+  "name": "typescript-learning",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A personal TypeScript handbook, code repository, and interview preparation resource, built module by module.",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc",
+    "watch": "tsc --noEmit --watch",
+    "example": "tsx",
+    "clean": "node -e \"require('node:fs').rmSync('dist',{recursive:true,force:true})\""
+  },
+  "keywords": [
+    "typescript",
+    "learning",
+    "handbook",
+    "interview-preparation"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "22.10.2",
+    "tsx": "4.19.2",
+    "typescript": "5.7.2"
+  }
+}

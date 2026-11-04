@@ -1,0 +1,33 @@
+{
+  "compilerOptions": {
+    // Which JavaScript version tsc emits. ES2022 is safe for Node 22 and modern browsers.
+    "target": "ES2022",
+    "module": "preserve",
+    "moduleResolution": "bundler",
+    "lib": ["ES2022"],
+    "types": ["node"],
+
+    // Strict mode. Explained in detail in Module 01 and Module 14.
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "noFallthroughCasesInSwitch": true,
+    "noImplicitOverride": true,
+
+    // Compiled JavaScript goes to dist/, mirroring the module folders.
+    "rootDir": ".",
+    "outDir": "dist",
+    "sourceMap": true,
+
+    "removeComments": false,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "isolatedModules": true,
+    "verbatimModuleSyntax": true
+  },
+
+  "include": ["verify-setup.ts", "0*/examples/**/*.ts", "1*/examples/**/*.ts"],
+
+  // *.intentional-error.ts files are meant to fail type checking, so they are kept out of
+  // the build. Each one is explained in its module's README.
+  "exclude": ["node_modules", "dist", "**/*.intentional-error.ts"]
+}
