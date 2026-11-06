@@ -175,8 +175,8 @@ by a type, written after the name.
 
 ```ts
 // Variables
-const studentName: string = 'Arqam';
-const studentAge: number = 21;
+const studentName: string = 'Joydeep';
+const studentAge: number = 20;
 const isEnrolled: boolean = true;
 
 // Function parameters and return type
@@ -473,8 +473,8 @@ hello-typescript.ts
   Remove the types and this file is already valid JavaScript.
 
 type-annotations.ts
-  Arqam is 21 years old.
-  Next year: 22
+  Joydeep is 20 years old.
+  Next year: 21
   Enrolled: true
 
 type-inference.ts
