@@ -13,7 +13,7 @@ interactively.
 | — | Repository setup | ✅ Done |
 | 01 | Fundamentals | ✅ Written |
 | 02 | Basic Types | ✅ Written |
-| 03 | Objects and Interfaces | ⬜ Planned |
+| 03 | Objects and Interfaces | ✅ Written |
 | 04 | Functions | ⬜ Planned |
 | 05 | Arrays and Tuples | ⬜ Planned |
 | 06 | Union and Narrowing | ⬜ Planned |
