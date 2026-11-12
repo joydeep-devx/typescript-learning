@@ -14,7 +14,7 @@ interactively.
 | 01 | Fundamentals | ✅ Written |
 | 02 | Basic Types | ✅ Written |
 | 03 | Objects and Interfaces | ✅ Written |
-| 04 | Functions | ⬜ Planned |
+| 04 | Functions | ✅ Written |
 | 05 | Arrays and Tuples | ⬜ Planned |
 | 06 | Union and Narrowing | ⬜ Planned |
 | 07 | Type Aliases and Interfaces | ⬜ Planned |
